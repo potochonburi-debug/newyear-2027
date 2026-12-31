@@ -93,18 +93,6 @@ button{
 
 .small{color:#f4ddff}
 
-#youtubePlayer{
- display:none;
- margin-top:20px;
-}
-
-#youtubePlayer iframe{
- width:100%;
- height:220px;
- border:0;
- border-radius:15px;
-}
-
 </style>
 </head>
 
@@ -145,24 +133,6 @@ button{
 <div class="sign">จากโต้ที่รัก 💜</div>
   </div>
 
-  <div id="youtubePlayer">
-
-   <p>🎶 เพลงรัก – Three Man Down 💗</p>
-
-   <iframe
-    id="musicFrame"
-    src=""
-    title="เพลงรัก Three Man Down"
-    allow="autoplay; encrypted-media; picture-in-picture"
-    allowfullscreen>
-   </iframe>
-
-   <button onclick="stopMusic()">
-    ⏸ หยุดเพลง
-   </button>
-
-  </div>
-
  </div>
 
  <p style="margin-top:30px">
@@ -179,41 +149,12 @@ function openLetter(){
  document.getElementById('letter').classList.toggle('show');
 }
 
-// เพลงรัก Three Man Down
-let playing=false;
-
+// เปิดเพลงรัก Three Man Down ใน YouTube
 function music(){
-
- const player=document.getElementById('youtubePlayer');
- const frame=document.getElementById('musicFrame');
-
- if(!playing){
-
-  player.style.display='block';
-
-  frame.src='https://www.youtube.com/embed/OYPiXBIgvJ8?autoplay=1';
-
-  playing=true;
-
- }else{
-
-  stopMusic();
-
- }
-
-}
-
-// หยุดเพลง
-function stopMusic(){
-
- const player=document.getElementById('youtubePlayer');
- const frame=document.getElementById('musicFrame');
-
- frame.src='';
- player.style.display='none';
-
- playing=false;
-
+ window.open(
+  'https://www.youtube.com/watch?v=OYPiXBIgvJ8',
+  '_blank'
+ );
 }
 
 // หัวใจลอย
