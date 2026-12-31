@@ -118,12 +118,12 @@ button{
    💌 เปิดจดหมายรัก
   </button>
 
-  <button onclick="playHook()">
-   🎵 เล่นท่อนฮุก
+  <button onclick="playSong()">
+   🎵 เปิดเพลงของเรา
   </button>
 
   <p id="musicStatus" class="small">
-   เพลงรัก – Three Man Down 💗
+   เพลงพิเศษจาก Suno 💗
   </p>
 
   <div class="letter" id="letter">ปีใหม่แล้วนะแฟน 💗
@@ -154,14 +154,14 @@ function openLetter(){
  document.getElementById('letter').classList.toggle('show');
 }
 
-// เปิดเพลงรัก Three Man Down
-function playHook(){
+// เปิดเพลง AI จาก Suno
+function playSong(){
 
  document.getElementById('musicStatus').textContent =
- 'กำลังเปิดเพลงรักใน YouTube 💗';
+ 'กำลังเปิดเพลงพิเศษของเรา 💗';
 
  window.open(
-  'https://www.youtube.com/watch?v=OYPiXBIgvJ8&t=60s',
+  'https://suno.com/s/TsWlwuuYAV49VWhg',
   '_blank'
  );
 
