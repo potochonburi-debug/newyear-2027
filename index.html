@@ -100,7 +100,7 @@ button{
 
 #youtubePlayer iframe{
  width:100%;
- height:200px;
+ height:220px;
  border:0;
  border-radius:15px;
 }
@@ -146,19 +146,21 @@ button{
   </div>
 
   <div id="youtubePlayer">
+
    <p>🎶 เพลงรัก – Three Man Down 💗</p>
 
    <iframe
     id="musicFrame"
     src=""
     title="เพลงรัก Three Man Down"
-    allow="autoplay; encrypted-media"
+    allow="autoplay; encrypted-media; picture-in-picture"
     allowfullscreen>
    </iframe>
 
    <button onclick="stopMusic()">
     ⏸ หยุดเพลง
    </button>
+
   </div>
 
  </div>
@@ -177,7 +179,7 @@ function openLetter(){
  document.getElementById('letter').classList.toggle('show');
 }
 
-// ระบบเปิดเพลง
+// เพลงรัก Three Man Down
 let playing=false;
 
 function music(){
@@ -189,7 +191,7 @@ function music(){
 
   player.style.display='block';
 
-  frame.src='https://www.youtube.com/embed?listType=search&list=เพลงรัก%20Three%20Man%20Down&autoplay=1';
+  frame.src='https://www.youtube.com/embed/OYPiXBIgvJ8?autoplay=1';
 
   playing=true;
 
@@ -201,7 +203,7 @@ function music(){
 
 }
 
-// ระบบหยุดเพลง
+// หยุดเพลง
 function stopMusic(){
 
  const player=document.getElementById('youtubePlayer');
